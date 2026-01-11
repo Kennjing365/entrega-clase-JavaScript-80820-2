@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea.JS | Simulador de turnos</title>
+    <link rel="stylesheet" href="./estilos css/style.css">
+</head>
+<body>
+    <h1>Gestor De Turnos Para Empleados.</h1>
+
+    <form id="formTurno">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="date" id="fecha"  required>
+        <input type="time" id="hora_entrada"   required>
+        <input type="time" id="hora_salida"   required>
+        <button type="submit">Agregar Turno</button>
+    </form>
+
+    <h2>Lista De Turnos Agregados</h2>
+    <div id="listaTurnos"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
